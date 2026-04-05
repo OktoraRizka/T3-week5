@@ -1,0 +1,72 @@
+/* style.qss */
+QMainWindow {
+    background-color: #ECF0F1; /* Warna biru gelap atas */
+}
+
+QMenu {
+    background-color: #2C3E50; /* Biru tua gelap */
+    color: white;
+    border: 1px solid #34495E;
+}
+
+QMenu::item:selected {
+    background-color: #34495E; /* Warna saat kursor menyorot menu */
+}
+
+QMenu::separator {
+    height: 1px;
+    background: #4E6A85;
+    margin: 5px 10px;
+}
+
+QTextEdit {
+    background-color: white;
+    color: #2C3E50;
+    font-family: 'Consolas', 'Monospace';
+    font-size: 12pt;
+    border: none;
+}
+
+QToolBar QToolButton{
+    background-color: #ECF0F1; /* Warna biru terang bawah */
+    color: #2C3E50;
+    border: none;
+    padding: 5px;
+}
+
+QToolBar QToolButton:hover {
+    background-color: #FFFFFF; /* Warna sedikit lebih terang saat hover */
+    border-radius: 3px;
+}
+
+QMenuBar {
+    background-color: #2C3E50;
+    color: white;
+}
+
+QMenuBar::item:selected {
+    background-color: #34495E;
+}
+
+QStatusBar {
+    background-color: #ECF0F1;
+    color: 2C3E50;
+    border-top: 1px solid #2C3E50;
+}
+
+QStatusBar QLabel {
+    color: 2C3E50;
+    background-color: transparent;
+    padding: 2px 5px;
+}
+
+QPushButton {
+    background-color: #34495E;
+    color: white;
+    border-radius: 4px;
+    padding: 5px 15px;
+}
+
+QPushButton:hover {
+    background-color: #4E6A85;
+}
